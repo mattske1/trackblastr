@@ -8,3 +8,5 @@ my-library*.json
 my-library*.csv
 activity-log.csv
 *.local.*
+
+!references/credentials.md
