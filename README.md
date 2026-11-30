@@ -8,7 +8,7 @@ Think of it like a street team hanging flyers, or a small engine that keeps thin
 
 ## What it does
 
-1. **The Library** — your whole catalog in one structured file: every track, every working link (YouTube, Spotify, Apple Music, Deezer, wherever your music lives). You share from it whenever you want; your agent always has the right link for the right moment.
+1. **The Library** — your whole catalog in one structured file: every track, every working link. Include whichever platforms you want to promote — YouTube and Spotify are the easiest to start with, then Apple Music, Deezer, SoundCloud, Bandcamp, all of them. Different audiences live in different places; a full link set lets your agent match the link to the room, and lets you find out where your audience actually is. You share from it whenever you want; your agent always has the right link for the right moment.
 2. **Credentials, taught safely** — a built-in sub-skill that teaches you how to give your agent access to *your own* accounts the right way. Secrets live in your secure storage only. Nothing secret ever goes in a repo — this one included.
 3. **The Schedule** — a per-platform posting rhythm designed to stay inside each platform's rules. V1 covers **X, Bluesky, Tumblr, and LinkedIn**. No API connection yet — your agent prepares the work and assists you; you approve queues before anything posts. The rails stay the same when connectors arrive.
 4. **Recommendations** — on a schedule you set, your agent watches for people publicly *asking* for music and answers with one track of yours that genuinely fits the ask. Invited, fitted, capped, logged — the opposite of spam.
