@@ -1,0 +1,10 @@
+# NEVER commit secrets. See references/credentials.md.
+*credential*
+*secret*
+*token*
+config.local.json
+my-config.json
+my-library*.json
+my-library*.csv
+activity-log.csv
+*.local.*

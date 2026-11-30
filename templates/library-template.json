@@ -1,0 +1,22 @@
+{
+  "library_owner": "YOUR NAME OR LABEL HERE",
+  "notes": "One record per released track. Verify every link opens. Never invent a link. See examples/ for a complete real library.",
+  "tracks": [
+    {
+      "artist": "",
+      "title": "",
+      "album": "",
+      "genre": "",
+      "pitch": "One line, in the artist's own words: what is this song, who is it for?",
+      "duration_seconds": null,
+      "links": {
+        "youtube": "",
+        "spotify": "",
+        "apple_music": "",
+        "deezer": "",
+        "soundcloud": "",
+        "bandcamp": ""
+      }
+    }
+  ]
+}

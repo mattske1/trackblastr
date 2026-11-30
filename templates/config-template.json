@@ -1,0 +1,16 @@
+{
+  "NOTICE": "Identity and preferences only. NEVER put passwords, tokens, or codes in this file. See references/credentials.md.",
+  "artist_or_label": "",
+  "platforms": {
+    "x":        { "active": false, "handle": "", "own_posts_per_day_max": 3, "recommendation_replies_per_day_max": 5 },
+    "bluesky":  { "active": false, "handle": "", "own_posts_per_day_max": 3, "recommendation_replies_per_day_max": 3 },
+    "tumblr":   { "active": false, "handle": "", "own_posts_per_day_max": 2, "recommendation_replies_per_day_max": 0 },
+    "linkedin": { "active": false, "handle": "", "own_posts_per_week_max": 4, "recommendation_replies_per_day_max": 0 }
+  },
+  "approval": {
+    "own_posts_require_approval": true,
+    "recommendation_launch_exception": false,
+    "notes": "If recommendation_launch_exception is true, the agent may post ONE recommendation reply per watch session without asking first. Everything else waits for the user's approval."
+  },
+  "reporting": { "cadence": "weekly" }
+}
